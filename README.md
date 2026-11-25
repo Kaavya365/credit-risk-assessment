@@ -1,0 +1,1 @@
+Building a credit risk assessment application that uses empirical and statistical methods using python and all relevant libraries. 
