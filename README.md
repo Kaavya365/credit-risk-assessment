@@ -16,10 +16,13 @@ https://www.kaggle.com/datasets/laotse/credit-risk-dataset
 | loan_status |	Loan status (0 is non default 1 is default) |
 | loan_percent_income |	Percent income |
 | cb_person_default_on_file |	Historical default |
-| cb_preson_cred_hist_length |	Credit history length |
+| cb_person_cred_hist_length |	Credit history length |
 ## Setup:
-1. `python -m venv .venv`
-2. `pip install -r requirements.txt`
+1. Download the data and set up the folder structure
+2. The CSV goes in data/raw/credit_risk_dataset.csv
+3. `.venv\Scripts\activate` (on Windows)
+4. `python -m venv .venv`
+5. `pip install -r requirements.txt`
 ## Steps:
 1. run data-audit.ipynb
-3. run stats-p1.ipynb
+2. run stats-p1.ipynb
